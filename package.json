@@ -1,0 +1,17 @@
+{
+  "name": "conventional-commit-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Lenmor Dimanalata",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "conventional-changelog-angular": "^8.0.0",
+    "conventional-recommended-bump": "^11.2.0"
+  }
+}
